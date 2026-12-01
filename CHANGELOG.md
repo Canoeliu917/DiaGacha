@@ -1,5 +1,7 @@
 # DiaGacha 版本更新总目
 
+最新设计续作包为 **v60**（2026-12-01）：[改动与范围](changelog/CHANGELOG-v60.md) · [包内入口](releases/v60/index.html) · [发布与下载](https://github.com/Canoeliu917/DiaGacha/releases/tag/v60)。运行玩法仍以v57为基线。
+
 当前邀请试玩版为 **v57**。**[手机／电脑打开 v57](https://canoeliu917.github.io/DiaGacha/?v=57)** · [固定分享入口](https://canoeliu917.github.io/DiaGacha/releases/v57/index.html) · [最新源码](https://github.com/Canoeliu917/DiaGacha/tree/codex/scoring-v38)
 
 本次将 v41–v51 的工作记录补齐，并保留 v21–v40 已有原文。每版可以查看改动、对应提交、源码快照以及有证据的验证结果；日期采用 Git 提交日期（UTC+8），不冒充精确部署时间。v41–v46 依据提交和带版本号的工作／验收文件追溯整理，历史上没有对应 Git tag；旧测试文件存在，不等于此次重新测试了旧版。

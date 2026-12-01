@@ -1,0 +1,212 @@
+{
+  "version": "v60",
+  "date": "2026-12-01",
+  "runtimeBaseline": "v57",
+  "approvedImage": {
+    "path": "approved/threshold-v60.png",
+    "bytes": 2164967,
+    "sha256": "ae34fd7e5c3dafff295e62fafa7790fde95ea8e763984cbe61786dbec2879f89"
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 34,
+      "sha256": "c629f87dad212fb26724867e38461c1e66166d06f8df89be21f0c1c7762269b6"
+    },
+    {
+      "path": "approved/threshold-v60.png",
+      "bytes": 2164967,
+      "sha256": "ae34fd7e5c3dafff295e62fafa7790fde95ea8e763984cbe61786dbec2879f89"
+    },
+    {
+      "path": "comparisons/threshold-thicker-yarn.png",
+      "bytes": 2083987,
+      "sha256": "0b7e357d25046492499691aec7a5f699883b46dfdfc406e8bde9a302e569122b"
+    },
+    {
+      "path": "game-v57.html",
+      "bytes": 5655060,
+      "sha256": "813d8a42b0f62e9c156fc8a3e48453e4d99c578bc08cc5ab6c747b8791202c0e"
+    },
+    {
+      "path": "gameplay/SIX_DIMENSIONS.md",
+      "bytes": 3758,
+      "sha256": "e3b2b3cb9debd5c0bc4a399abf74c615fc8300e3a39b4ba078577374d2d761ed"
+    },
+    {
+      "path": "index.html",
+      "bytes": 15807,
+      "sha256": "fb9258abd80b9cd1d4403ff4d07ac6e8cf570db783d93bd81c5ac461254765cf"
+    },
+    {
+      "path": "poses/boards/forms-01-07.png",
+      "bytes": 1683094,
+      "sha256": "475fffbd7749cf25995c8f4dc10b89dadb05674c061321851f6a3d6bfc691845"
+    },
+    {
+      "path": "poses/boards/forms-08-14.png",
+      "bytes": 1581307,
+      "sha256": "4fff43d80a9f048f35179f74f9c23d6fbfca08c46f5e282f403cea7cefc7a930"
+    },
+    {
+      "path": "poses/boards/forms-15-21.png",
+      "bytes": 1619881,
+      "sha256": "bdd20123cf279d045f13cc538ed5d512dc9ba4e94fffd7fa65836f6e3d64f33e"
+    },
+    {
+      "path": "poses/catalog-21.json",
+      "bytes": 33396,
+      "sha256": "f1b474b14887aa2903117561c468af22cbb88679960720dcaf1e9427fd32e52d"
+    },
+    {
+      "path": "poses/catalog-21.md",
+      "bytes": 26390,
+      "sha256": "7854489b83169f4e4165986f8212f87013c928a3be0fdb2d50ca71d355572e6a"
+    },
+    {
+      "path": "prompts/boards-generation.json",
+      "bytes": 10748,
+      "sha256": "d417947aecb9051e6adb25d5522f9462102b5cdde44ee03955f767dc36e510ed"
+    },
+    {
+      "path": "prompts/confrontation.txt",
+      "bytes": 1964,
+      "sha256": "93c636069f1c99eb919191e43943333db660d90c7ac73891c564b7b22380955e"
+    },
+    {
+      "path": "prompts/empty-chair.txt",
+      "bytes": 4672,
+      "sha256": "dc1e47cc258c50454bec0cdb1563e42fb1c4fc27d40291cff2275ee35aad8a13"
+    },
+    {
+      "path": "prompts/materials-zh.txt",
+      "bytes": 1368,
+      "sha256": "992fcf893e6fb61e32a9140c4b514beb9cdc68baf3ffa657e1dd3a4bfde3604b"
+    },
+    {
+      "path": "prompts/threshold-base.txt",
+      "bytes": 3983,
+      "sha256": "1392380fdc2f7f916cb8c2498e76d74d1fe860e83c72b33d533e3cd2ea7af9eb"
+    },
+    {
+      "path": "prompts/threshold-refinement.txt",
+      "bytes": 3793,
+      "sha256": "0a432eecded89257148d81627c0d1cce623dfee8b2461290da3fd52070f37fd1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1942,
+      "sha256": "05933aea78f2190da1eaab19a102953caecd403da5de7ede85fd16d37099e8ff"
+    },
+    {
+      "path": "references/earlier-chairs-stage.png",
+      "bytes": 1811869,
+      "sha256": "b224912e9ae3f918c06857fcc374bd768be72b181cd173ac4cfd554bb7050834"
+    },
+    {
+      "path": "references/earlier-figures.png",
+      "bytes": 921212,
+      "sha256": "94729a8a0d8c86d2e19b0c0603385257fb7d43c6dc54a900d1ac9a835767397a"
+    },
+    {
+      "path": "references/earlier-motion.png",
+      "bytes": 1204577,
+      "sha256": "99680faeb786e1802e0d0147459117622c61c356189887ebaee0ba03c85e0c31"
+    },
+    {
+      "path": "references/figure-structure.png",
+      "bytes": 320277,
+      "sha256": "73a4fbc14da5dca2ddc09a4d2aa438f284f4f827b687dd6d83ae36431d9fdd8d"
+    },
+    {
+      "path": "references/figure-variants.png",
+      "bytes": 355212,
+      "sha256": "5e54b7d26644d5a5388e049023c7d077375724ff96232e1c3614068ae035f914"
+    },
+    {
+      "path": "references/original-confrontation.png",
+      "bytes": 2449284,
+      "sha256": "c6999c7f25eabc96c1618e1e69f594be4ddc5ff9aa9f59d8673cdae589f32206"
+    },
+    {
+      "path": "references/original-threshold.png",
+      "bytes": 2606324,
+      "sha256": "92f967f4d09ae2611506cd9948a7754a9565463d7e78231387df3d7b6afb9f13"
+    },
+    {
+      "path": "references/wire-chairs.jpg",
+      "bytes": 285387,
+      "sha256": "db0f69922d0d6f89ef09c344ceb27ef184627f9c730e42a6cd730a54ab54c23e"
+    },
+    {
+      "path": "scenes/confrontation.png",
+      "bytes": 2030137,
+      "sha256": "b08f71806f84c491adcd3359e7ff97e6c2c9fa157068b51f72fdb366551a5f3b"
+    },
+    {
+      "path": "scenes/empty-chair.png",
+      "bytes": 2164979,
+      "sha256": "8cb40102d920b90af510186b111d92042d27f3f33015ecff8b112803d180cb4a"
+    },
+    {
+      "path": "source/ACTIVE_CARDS_V39.json",
+      "bytes": 48846,
+      "sha256": "82bf7f5086d558c1459c8dc5cec6cdc26cab64d4fb20b6bdbbdccbd42b3384ee"
+    },
+    {
+      "path": "source/art-figures-v39.js",
+      "bytes": 26876,
+      "sha256": "0de5a6896cecabf849232b2d36db6c2797fa45bb0c488069a308229a43998c4f"
+    },
+    {
+      "path": "source/cards.json",
+      "bytes": 388842,
+      "sha256": "bd050edd9fa6475d6a351dbc7f6d286b8b8e78e737809e7255cf1bcdc38af9d7"
+    },
+    {
+      "path": "source/scoring-v38.js",
+      "bytes": 6467,
+      "sha256": "050123850b45b167c9fff3bd233972dd435c1092df121f68a6832b01e41b37f6"
+    },
+    {
+      "path": "START-HERE.md",
+      "bytes": 2772,
+      "sha256": "d82260052ce8588f8036e551a4b66eef4a410c95634b1eef4d8bce629863dafe"
+    },
+    {
+      "path": "style/DESIGN_CONCEPT.md",
+      "bytes": 5778,
+      "sha256": "c17d9119a3ff4adcebbf8eaaf2315326a8fd1933ea1131e33a4c3eae4634b4ad"
+    },
+    {
+      "path": "style/MATERIAL_STYLE.md",
+      "bytes": 5885,
+      "sha256": "d01d2217b2ede2f56b8d85c0215d506bc0abf54574e5b20eb329731d561a33a2"
+    },
+    {
+      "path": "style/material-palette.json",
+      "bytes": 1342,
+      "sha256": "9a4783aeb98cb612211a4b27356c624beacf529fe3cc830a8f913058c67ff58a"
+    },
+    {
+      "path": "style/material-palette.png",
+      "bytes": 39618,
+      "sha256": "6964bb95edeca29eeeea4d6a869b5cac6a59d10b31b4a6e542ca246b5bc81cba"
+    },
+    {
+      "path": "style/material-palette.svg",
+      "bytes": 1646,
+      "sha256": "68211b1b54b0f7665799e43cc80ea9c63cc99a9a59ca018cce3d18d92996205c"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 1210,
+      "sha256": "f1d1648684bd0129d93539c4e396cee1bf8630d2a910fd997d3b4821504cf48c"
+    },
+    {
+      "path": "verify.cjs",
+      "bytes": 1911,
+      "sha256": "5afd53cabc21de4f5517a4c78bb53928281ec8d311f1e9765b0cbc5a9a64c527"
+    }
+  ]
+}

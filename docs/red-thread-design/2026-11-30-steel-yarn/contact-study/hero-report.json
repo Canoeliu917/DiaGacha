@@ -1,0 +1,62 @@
+{
+  "name": "hero",
+  "status": "prototype, not approved artwork",
+  "limits": "Static finite-thickness yarn cores; no fabric friction, fibre collision, animation or gameplay integration.",
+  "metrics": {
+    "iterations": 96,
+    "segments": 2203,
+    "rods": 50,
+    "pinned": 12,
+    "tolerance": 0.1,
+    "lengthTolerance": 0.04,
+    "initialMaxPenetration": {
+      "rod": 0,
+      "self": 7.507788416844196,
+      "inter": 2.3091056464207065
+    },
+    "maxRodPenetration": 0.037853099985144745,
+    "maxSelfPenetration": 0.023031218459038882,
+    "maxInterRopePenetration": 0.0002601542828166714,
+    "penetratingPairs": {
+      "rod": 8,
+      "self": 5,
+      "inter": 1
+    },
+    "pairsOverTolerance": {
+      "rod": 0,
+      "self": 0,
+      "inter": 0
+    },
+    "worstPairs": {
+      "rod": [
+        "hip to collar to side, one continuous mantle lashing:185",
+        "collar bar"
+      ],
+      "self": [
+        "hip to collar to side, one continuous mantle lashing:186",
+        "hip to collar to side, one continuous mantle lashing:182"
+      ],
+      "inter": [
+        "cane binding:714",
+        "stair guide tied to cane:276"
+      ]
+    },
+    "maxPinDrift": 0,
+    "maxStretchRatio": 0.039786333229723976,
+    "maxCompressionRatio": 0.006372201704182153,
+    "maxLengthError": 0.12161360043614122,
+    "collisionPass": true,
+    "lengthPass": true,
+    "pass": true
+  },
+  "rendering": {
+    "width": 1254,
+    "height": 1254,
+    "supersampling": 2,
+    "visibleRopeSamples": 95228,
+    "occludedRopeSamples": 4090,
+    "ropes": 6,
+    "baseDye": "#B81B22",
+    "output": "hero-contact-study.png"
+  }
+}

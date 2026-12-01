@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "reference": "C:/Users/Administrator/AppData/Local/Temp/codex-clipboard-63929f89-0f26-40e2-a6c9-26285a5842a5.png",
+  "output": "02-threshold-fine-yarn.png",
+  "source": "C:/Users/Administrator/.codex/generated_images/01a1e550-91ec-7273-8ea4-00047295fefe/exec-5a30c533-a9cb-4a87-92c2-140ad4f00f0b.png",
+  "status": "material and composition preview, awaiting user review",
+  "updates": [
+    "删除胸前密集编织，恢复原来两条清楚的衣襟走线",
+    "信封保留精巧封缄",
+    "后撤裙摆增加两条有捻股与短绒的毛线衣褶",
+    "扶门处保持黑色手掌与手腕清楚，不绑手",
+    "保留用户重新选定参考图中的门槛红毛线"
+  ],
+  "passes": [
+    {
+      "promptFile": "threshold-fine-yarn-prompt.txt",
+      "source": "C:/Users/Administrator/.codex/generated_images/01a1e550-91ec-7273-8ea4-00047295fefe/exec-04f5b59a-ed35-44db-9ced-3199ee9e2e14.png"
+    },
+    {
+      "prompt": "Make a VERY LOCAL material correction to the supplied image. Reproduce everything identically except the TWO thin smooth red curves inside the RIGHT figure's open coat. All figures, original simple left lapel, every black metal contour, empty space, heads, envelope, red doorway, hands, fingers, posture, background and camera are locked unchanged.\n\nThe two added inner hem-fold curves on the right run from the red waist knot near x970 y660 to the hem near x700 y1090. They currently look like smooth red wire. Change EACH of these TWO curves to an unmistakably SOFT RED WOOL STRAND, about 55–65% the diameter of the existing main red curved coat edge: fine enough to remain subordinate, but thick enough to visibly show little twisted plies and soft short wool fibres at this full image scale. Preserve the exact two flowing paths and the large white gaps between them. No additional curves. Add tiny well-crafted winding anchors at their existing endpoints; correct front/behind contact, no floating ends. Both new strands MUST have a soft fuzzy edge, matte fibrous shading, clearly spun-yarn texture and delicate fine nap just like the main red garment yarn. No sleek wire, smooth cord, red metal, plastic filaments, pencil strokes, thread-thin shiny lines or coarse rope. Base dyed wool #B81B22. Soft neutral shading retains textile volume.\n\nDO NOT fill the body with wool, add a chest panel, weave a net, change the silhouettes, add more knots, or bind any hand. Both hands remain exactly in the current free and fully readable poses. The left chest stays clear with its existing two simple red garment paths. Highest material finesse, fine short plush fibres on the TWO corrected strands. One same square image, no labels.",
+      "source": "C:/Users/Administrator/.codex/generated_images/01a1e550-91ec-7273-8ea4-00047295fefe/exec-5a30c533-a9cb-4a87-92c2-140ad4f00f0b.png"
+    }
+  ],
+  "palette": "../material-palette.json",
+  "limitations": "视觉示意，未逐像素校色，未以生成图声明全场景物理碰撞验证通过。"
+}

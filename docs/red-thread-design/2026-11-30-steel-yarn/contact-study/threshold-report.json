@@ -1,0 +1,62 @@
+{
+  "name": "threshold",
+  "status": "prototype, not approved artwork",
+  "limits": "Static finite-thickness yarn cores; no fabric friction, fibre collision, animation or gameplay integration.",
+  "metrics": {
+    "iterations": 56,
+    "segments": 2271,
+    "rods": 131,
+    "pinned": 14,
+    "tolerance": 0.1,
+    "lengthTolerance": 0.04,
+    "initialMaxPenetration": {
+      "rod": 3.2805240939845164,
+      "self": 7.355800832878915,
+      "inter": 3.39006914487448
+    },
+    "maxRodPenetration": 0.04706633915161973,
+    "maxSelfPenetration": 0.006132763088880111,
+    "maxInterRopePenetration": 0.0008445035706694526,
+    "penetratingPairs": {
+      "rod": 17,
+      "self": 10,
+      "inter": 2
+    },
+    "pairsOverTolerance": {
+      "rod": 0,
+      "self": 0,
+      "inter": 0
+    },
+    "worstPairs": {
+      "rod": [
+        "threshold tension cord, anchored at lintel and sill:687",
+        "threshold post under left foot"
+      ],
+      "self": [
+        "threshold tension cord, anchored at lintel and sill:671",
+        "threshold tension cord, anchored at lintel and sill:687"
+      ],
+      "inter": [
+        "folded flap lacing:65",
+        "sewn envelope border:37"
+      ]
+    },
+    "maxPinDrift": 0,
+    "maxStretchRatio": 0.03883746040898958,
+    "maxCompressionRatio": 0.015648857997387484,
+    "maxLengthError": 0.12456585428407774,
+    "collisionPass": true,
+    "lengthPass": true,
+    "pass": true
+  },
+  "rendering": {
+    "width": 1254,
+    "height": 1254,
+    "supersampling": 2,
+    "visibleRopeSamples": 129918,
+    "occludedRopeSamples": 2782,
+    "ropes": 7,
+    "baseDye": "#B81B22",
+    "output": "threshold-contact-study.png"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "recordDate": "2026-11-23",
+  "timezone": "Asia/Shanghai",
+  "generatedAt": "2026-11-23T15:49:34.216Z",
+  "archivedAt": "2026-11-23T15:57:42.419Z",
+  "method": "built-in image_gen; authorized red-only post-calibration",
+  "scope": "Design discussion and three samples only; no production game assets replaced.",
+  "status": "Archived at user request; samples not individually accepted as final art.",
+  "latestUserDecision": "恢复原舞台视角和线条人的体态、动作，把火柴作为形象识别和叙事隐喻；取消所有舞台置于火柴盒的限制。",
+  "rejectedDirections": [
+    "低幼童趣火柴拟人",
+    "僵直同质的火柴杆身体",
+    "固定火柴盒内部舞台视角"
+  ],
+  "proposedDetailsNotApproved": [
+    "小椭圆火柴药头",
+    "短颈",
+    "少量焦痕"
+  ],
+  "references": [
+    "references/approved-figures.png",
+    "references/chairs-stage.png",
+    "references/approved-motion.png"
+  ],
+  "promptFile": "prompts.txt",
+  "samples": [
+    {
+      "n": 1,
+      "title": "空椅：邀请与迟疑",
+      "file": "assets/match-identity-01.png",
+      "status": "direction-example-not-user-approved",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "36281a8f7222d48fa01ab3f6fd59b5075cb75ff73e7b494d38b4a8b40e9f133f",
+      "originalGeneratedFile": "exec-687bb821-fbc3-4fc1-98f3-6a22818402e7.png",
+      "originalSha256": "e890a2545448910e578362b7b48c8fd1bf99c7b1f0d33cf3460d0c1a3ac38e1d",
+      "prompt": "Use case: stylized-concept. Generate ONE square DiaGacha theatre card concept, not a contact sheet.\nREFERENCE ROLES: Image 1 is the primary LOCKED character shape language: bent tapered white-body, broad angular white-body, short rounded white-body, bold black outlines, freely articulated thin black arms and legs. Images 2 and 3 establish the APPROVED open theatrical staging, pencil scenery and narrative props. Use their mature sparse theatrical drawing style. They are three-frame references; output only ONE scene.\nLATEST USER CORRECTION OVERRIDES PREVIOUS MATCHBOX IDEAS: restore the old expansive stage and the original diverse geometric LINE-PEOPLE bodies and acting. Add a recognizable MATCH identity to those existing actors. Do NOT turn torsos into long narrow sticks. Do NOT put any theatre inside a matchbox, drawer, miniature diorama, box rim, or product mockup. Actors are adults in an abstract mature theatrical visual language.\nCHARACTER DESIGN: retain the irregular tapered, triangular, broad quadrilateral and short round white torso shapes from reference 1. Strong confident black outer contours, white interiors; sparse black garment collar/lapel/hem cues when appropriate. Each actor's old small round head becomes a modest elongated oval MATCH HEAD, coated in flat deep red #B81B22 or partly blackened with a tiny charcoal crescent at its base, joined to its existing expressive torso by only a SHORT slender neck. This tiny oval cap plus short neck is the recurring branding motif; the body remains the original varied line-art person. Match-head is no bigger than the old head, tilted with the acting. NEVER draw a literal long matchstick body. No face, eyes, smile, nose, flame, smoke, baby proportions, glossy materials, yellow wood, cute cartoon accessories. All characters exactly two arms and two legs, articulating real actions with readable contact to their props. No floating additional hands.\nSTAGE: airy open theatre with real scenic architecture, open crop and layered depth. Background lines are pale gray loose anime key-animation searching pencils, angular and unfinished, no photorealism, no 3D rendering, no CAD. Bodies are bolder and clearer than scenery. White dominates background. Some authentic pencil restatements on actual scenery are welcome, no busy hatch field.\nRED SEMANTICS: red #B81B22 is the co-author's creative intervention. Aim 30-40% of effective red+black marks, excluding white and gray. Use red head caps plus selected meaningful prop surfaces, a decisive clothing/posture accent, and an architectural threshold/alternate route that follows actual scene geometry. Keep red within people/props/scene; no empty perimeter scribbles, exterior red slash marks, speed lines, orbit, halo, underlining or decorative swoosh. Achieve richness through specific narrative elements, not duplicate parallel lines. All red one flat ink hue. No gradients.\nComposition refined, theatrical, unsentimental, emotionally precise. No text, no borders, no branding text, no annotations or watermarks.\n\nSCENE 1 — restore the chair scene's wide OPEN ROOM diagonal stage view (reference 2), eye level slightly above the floor, not top-down isometric. One thin curved coat-shaped figure leans forward strongly from the hips, wide split stance, one palm offering a vacant chair, the other hand behind their back. Opposite, a short ROUND-bodied actor crouches and twists sideways while physically setting down another chair using both hands. Their bodies must clearly retain the original bent white wedge and white round silhouette, NOT identical rods. Small red match-head identities with short necks. Two vacant chairs behind create an implied absent audience. Loose gray window, hanging lamp, round table far back. One newly offered seat/back is red and one purposeful red floor passage bends BETWEEN actual chairs to the open doorway. Red fold accent follows the tense bent torso. Keep the front edge completely OPEN without a boxed stage base.",
+      "calibration": {
+        "changed": 75164,
+        "solid": 72262,
+        "edges": 2903,
+        "target": "#B81B22",
+        "nonRedChanges": 0,
+        "alphaChanges": 0,
+        "solidInterior": 61478,
+        "wrongInterior": 0
+      },
+      "effectiveRedPixelRatio": 0.52147217982517,
+      "pixelRatioNote": "Pixel metric excludes neutral gray and white; does not establish narrative relevance or visual approval."
+    },
+    {
+      "n": 2,
+      "title": "门槛：伸手与拒绝",
+      "file": "assets/match-identity-02.png",
+      "status": "direction-example-not-user-approved",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "34280eb2b4a690f4f38abfa5f65dd0f49a78c60fb111da1c0cb26d5a6f180c39",
+      "originalGeneratedFile": "exec-a2506eb0-56ed-45dd-ba9e-f000969e5d1f.png",
+      "originalSha256": "97d1da33e2220f05f592c74a86c1954ea2cab5790e263b49594e6d9c866d64a8",
+      "prompt": "Use case: stylized-concept. Generate ONE square DiaGacha theatre card concept, not a contact sheet.\nREFERENCE ROLES: Image 1 is the primary LOCKED character shape language: bent tapered white-body, broad angular white-body, short rounded white-body, bold black outlines, freely articulated thin black arms and legs. Images 2 and 3 establish the APPROVED open theatrical staging, pencil scenery and narrative props. Use their mature sparse theatrical drawing style. They are three-frame references; output only ONE scene.\nLATEST USER CORRECTION OVERRIDES PREVIOUS MATCHBOX IDEAS: restore the old expansive stage and the original diverse geometric LINE-PEOPLE bodies and acting. Add a recognizable MATCH identity to those existing actors. Do NOT turn torsos into long narrow sticks. Do NOT put any theatre inside a matchbox, drawer, miniature diorama, box rim, or product mockup. Actors are adults in an abstract mature theatrical visual language.\nCHARACTER DESIGN: retain the irregular tapered, triangular, broad quadrilateral and short round white torso shapes from reference 1. Strong confident black outer contours, white interiors; sparse black garment collar/lapel/hem cues when appropriate. Each actor's old small round head becomes a modest elongated oval MATCH HEAD, coated in flat deep red #B81B22 or partly blackened with a tiny charcoal crescent at its base, joined to its existing expressive torso by only a SHORT slender neck. This tiny oval cap plus short neck is the recurring branding motif; the body remains the original varied line-art person. Match-head is no bigger than the old head, tilted with the acting. NEVER draw a literal long matchstick body. No face, eyes, smile, nose, flame, smoke, baby proportions, glossy materials, yellow wood, cute cartoon accessories. All characters exactly two arms and two legs, articulating real actions with readable contact to their props. No floating additional hands.\nSTAGE: airy open theatre with real scenic architecture, open crop and layered depth. Background lines are pale gray loose anime key-animation searching pencils, angular and unfinished, no photorealism, no 3D rendering, no CAD. Bodies are bolder and clearer than scenery. White dominates background. Some authentic pencil restatements on actual scenery are welcome, no busy hatch field.\nRED SEMANTICS: red #B81B22 is the co-author's creative intervention. Aim 30-40% of effective red+black marks, excluding white and gray. Use red head caps plus selected meaningful prop surfaces, a decisive clothing/posture accent, and an architectural threshold/alternate route that follows actual scene geometry. Keep red within people/props/scene; no empty perimeter scribbles, exterior red slash marks, speed lines, orbit, halo, underlining or decorative swoosh. Achieve richness through specific narrative elements, not duplicate parallel lines. All red one flat ink hue. No gradients.\nComposition refined, theatrical, unsentimental, emotionally precise. No text, no borders, no branding text, no annotations or watermarks.\n\nSCENE 2 — frontal theatre view through a tall off-center open doorway in a spacious sketch interior, with foreground actors large and back room receding. The doorway is normal architecture, never a box sleeve. Left: broad trapezoidal white coat actor takes a long forward step, bends down, extends a SINGLE folded red letter held in ONE hand, the other hand touching their own chest. Right: slim curved white tapered-coat actor recoils into an S-like backward lean, one elbow bent and open palm clearly refusing the offered letter, other arm reaching toward the inside doorframe. Dynamic opposing lines of action, asymmetrical knees, articulate shoulders, physically readable. Both have SMALL red oval match heads on short necks with a very small blackened lower edge, no face. Red door jamb and threshold are a co-author's changed boundary; a single red seam following the recoil is the internal emotional metaphor. Gray loose unfinished wall and a distant unoccupied chair. Leave side and upper architecture freely cropped; no enclosing cube, drawer, box frame or stage pedestal.",
+      "calibration": {
+        "changed": 99178,
+        "solid": 95274,
+        "edges": 3904,
+        "target": "#B81B22",
+        "nonRedChanges": 0,
+        "alphaChanges": 0,
+        "solidInterior": 82195,
+        "wrongInterior": 0
+      },
+      "effectiveRedPixelRatio": 0.5719970701716949,
+      "pixelRatioNote": "Pixel metric excludes neutral gray and white; does not establish narrative relevance or visual approval."
+    },
+    {
+      "n": 3,
+      "title": "对峙：权势与反问",
+      "file": "assets/match-identity-03.png",
+      "status": "direction-example-not-user-approved",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "fb9b84f9083bd9223d92b5b87a9986334152d3c9eae0ff65ea6e637a1debd28d",
+      "originalGeneratedFile": "exec-ffab0103-c0bc-4c33-9823-1141326c7a92.png",
+      "originalSha256": "57ce2767d873cde9d2c4a85fba121936fe87347b519529a39062bcf007ff5822",
+      "prompt": "Use case: stylized-concept. Generate ONE square DiaGacha theatre card concept, not a contact sheet.\nREFERENCE ROLES: Image 1 is the primary LOCKED character shape language: bent tapered white-body, broad angular white-body, short rounded white-body, bold black outlines, freely articulated thin black arms and legs. Images 2 and 3 establish the APPROVED open theatrical staging, pencil scenery and narrative props. Use their mature sparse theatrical drawing style. They are three-frame references; output only ONE scene.\nLATEST USER CORRECTION OVERRIDES PREVIOUS MATCHBOX IDEAS: restore the old expansive stage and the original diverse geometric LINE-PEOPLE bodies and acting. Add a recognizable MATCH identity to those existing actors. Do NOT turn torsos into long narrow sticks. Do NOT put any theatre inside a matchbox, drawer, miniature diorama, box rim, or product mockup. Actors are adults in an abstract mature theatrical visual language.\nCHARACTER DESIGN: retain the irregular tapered, triangular, broad quadrilateral and short round white torso shapes from reference 1. Strong confident black outer contours, white interiors; sparse black garment collar/lapel/hem cues when appropriate. Each actor's old small round head becomes a modest elongated oval MATCH HEAD, coated in flat deep red #B81B22 or partly blackened with a tiny charcoal crescent at its base, joined to its existing expressive torso by only a SHORT slender neck. This tiny oval cap plus short neck is the recurring branding motif; the body remains the original varied line-art person. Match-head is no bigger than the old head, tilted with the acting. NEVER draw a literal long matchstick body. No face, eyes, smile, nose, flame, smoke, baby proportions, glossy materials, yellow wood, cute cartoon accessories. All characters exactly two arms and two legs, articulating real actions with readable contact to their props. No floating additional hands.\nSTAGE: airy open theatre with real scenic architecture, open crop and layered depth. Background lines are pale gray loose anime key-animation searching pencils, angular and unfinished, no photorealism, no 3D rendering, no CAD. Bodies are bolder and clearer than scenery. White dominates background. Some authentic pencil restatements on actual scenery are welcome, no busy hatch field.\nRED SEMANTICS: red #B81B22 is the co-author's creative intervention. Aim 30-40% of effective red+black marks, excluding white and gray. Use red head caps plus selected meaningful prop surfaces, a decisive clothing/posture accent, and an architectural threshold/alternate route that follows actual scene geometry. Keep red within people/props/scene; no empty perimeter scribbles, exterior red slash marks, speed lines, orbit, halo, underlining or decorative swoosh. Achieve richness through specific narrative elements, not duplicate parallel lines. All red one flat ink hue. No gradients.\nComposition refined, theatrical, unsentimental, emotionally precise. No text, no borders, no branding text, no annotations or watermarks.\n\nSCENE 3 — expansive palace-like OPEN THEATRE based on reference 3, lower spectator perspective with diagonally receding stairs and a broken gray column, not a box or miniature. Preserve broad authority actor and short rounded elder actor from reference 3. Broad white angular authority in spare black outlined drapery twists torso forward and points forcefully at the elder while one knee lunges onto a shallow step; keep small crown above its small match-head as an existing role identifier. The short rounded elder, wearing a spare outlined cloak, plants a cane in one hand and raises the other hand back in an articulate counter-question, upper body leans toward the authority, bent knees show resolve. Distinct body shape, not literal match shafts. Tiny elongated red match heads and SHORT necks; a narrow char-black base on authority head hints at exhausted authority, no smoke or literal flame. Throne far back in gray sketch. Red shoulder/drapery fold makes the authority's internal tension legible; red line follows an alternate continuous staircase edge to the elder's grounded cane; selected central step risers red, not huge painted floor area. This co-authored route subverts hierarchy within real architecture. No exterior arcs or ornamental motion marks.",
+      "calibration": {
+        "changed": 77159,
+        "solid": 74003,
+        "edges": 3174,
+        "target": "#B81B22",
+        "nonRedChanges": 0,
+        "alphaChanges": 0,
+        "solidInterior": 64788,
+        "wrongInterior": 0
+      },
+      "effectiveRedPixelRatio": 0.5801604185616454,
+      "pixelRatioNote": "Pixel metric excludes neutral gray and white; does not establish narrative relevance or visual approval."
+    }
+  ]
+}

@@ -1,5 +1,10 @@
 # DiaGacha · 咫牌
 
+**最新工作包：v60（2026-12-01）**。本轮归档暗铁丝与红毛线设计、用户认可主图、21种既有形态转译与16种姿态，方便跨电脑续作。运行玩法仍以v57为基线，500张卡尚未整体换图。
+
+- **[打开 v60 设计与续作入口](https://canoeliu917.github.io/DiaGacha/releases/v60/index.html)**
+- **[下载 v60 工作包](https://github.com/Canoeliu917/DiaGacha/releases/tag/v60)** · [包内接续说明](releases/v60/START-HERE.md) · [21型目录](releases/v60/poses/catalog-21.md)
+
 戏剧混搭抽卡网页游戏。当前版本 **v57**（2026-11-16）面向小范围邀请试玩：500 张常驻卡，777 张长期总图鉴。
 
 ## 打开游戏与版本记录
@@ -19,6 +24,10 @@
 
 ## 视觉设计记录
 
+- [v60 固定主参考、色卡、21形态与全部接续材料](releases/v60/README.md)
+- [2026-11-30 《对峙》与《门槛》黑灰金属和红毛线](docs/red-thread-design/2026-11-30-steel-yarn/README.md)
+- [2026-11-30 金属丝质感收录：椅子原图、画风参考、红线媒介与布景试验](docs/red-thread-design/2026-11-30-wire/README.md)
+- [2026-11-23 火柴人物与舞台设计记录：最新方向、探索取舍与三张样图](docs/red-thread-design/2026-11-23-match-identity/README.md)
 - [红线视觉设计 V10：效果图、交互预览与跨电脑接续记录](docs/red-thread-design/2026-11-16-v10/README.md)
 
 ## v57 更新
