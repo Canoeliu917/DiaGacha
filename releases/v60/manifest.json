@@ -10,8 +10,8 @@
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 34,
-      "sha256": "c629f87dad212fb26724867e38461c1e66166d06f8df89be21f0c1c7762269b6"
+      "bytes": 98,
+      "sha256": "73581284175601ebfb159f0bd9d3705bca4732326aa11dc75fc4fbb897991206"
     },
     {
       "path": "approved/threshold-v60.png",
