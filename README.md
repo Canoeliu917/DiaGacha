@@ -1,20 +1,47 @@
 # DiaGacha · 咫牌
 
-戏剧混搭抽卡网页游戏。当前版本 **v55**（2026-11-15）面向小范围邀请试玩：500 张常驻卡，777 张长期总图鉴。
+**最新工作包：v60（2026-12-01）**。本轮归档暗铁丝与红毛线设计、用户认可主图、21种既有形态转译与16种姿态，方便跨电脑续作。运行玩法仍以v57为基线，500张卡尚未整体换图。
+
+- **[打开 v60 设计与续作入口](https://canoeliu917.github.io/DiaGacha/releases/v60/index.html)**
+- **[下载 v60 工作包](https://github.com/Canoeliu917/DiaGacha/releases/tag/v60)** · [包内接续说明](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/releases/v60/START-HERE.md) · [21型目录](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/releases/v60/poses/catalog-21.md)
+
+戏剧混搭抽卡网页游戏。当前版本 **v57**（2026-11-16）面向小范围邀请试玩：500 张常驻卡，777 张长期总图鉴。
 
 ## 打开游戏与版本记录
 
-- **[手机／电脑打开 v55 邀请试玩版](https://canoeliu917.github.io/DiaGacha/releases/v55/index.html)**
+- **[手机／电脑打开 v57](https://canoeliu917.github.io/DiaGacha/?v=57)**
+- **[固定分享入口 v57](https://canoeliu917.github.io/DiaGacha/releases/v57/index.html)**
 - **[500张卡的碰撞学习图鉴](https://canoeliu917.github.io/DiaGacha/docs/collision-explorer-v55.html)**
-- **[全部版本更新记录：v21–v55](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/CHANGELOG.md)**
-- [v55 本次改动与验收](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/changelog/CHANGELOG-v55.md)
-- [最新版完整源码](https://github.com/Canoeliu917/DiaGacha/tree/codex/scoring-v38) · [v54 固定试玩归档](https://canoeliu917.github.io/DiaGacha/releases/v54/index.html)
+- **[全部版本更新记录：v21–v60](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/CHANGELOG.md)**
+- [v57 本次改动与验收](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/changelog/CHANGELOG-v57.md)
+- [最新版完整源码](https://github.com/Canoeliu917/DiaGacha/tree/codex/scoring-v38) · [v56 固定试玩归档](https://canoeliu917.github.io/DiaGacha/releases/v56/index.html) · [v55 固定试玩归档](https://canoeliu917.github.io/DiaGacha/releases/v55/index.html) · [v54 固定试玩归档](https://canoeliu917.github.io/DiaGacha/releases/v54/index.html)
 
 当前游戏由 `codex/scoring-v38` 分支根目录发布。仓库默认首页也提供上述导航；查看或下载完整最新版时，请使用“最新版完整源码”。下载后直接在浏览器打开其中的 `index.html` 即可游玩。
 
 根目录游戏入口指向最近发布版，网址中的 `?v=数字` 仅用于刷新缓存。v54 起使用 `releases/v54/index.html` 固定版本路径分享结果；以后的更新必须保留该文件，保证旧卡组继续显示当时的故事和分数。更早版本请通过更新记录中的固定提交和源码快照查看。
 
 [原 Sites 入口](https://diagacha-v38.whole-elk-7752.chatgpt.site)为旧入口；请使用上方 GitHub Pages 入口。同一浏览器中同一域名的根目录和版本目录共用收藏；不同浏览器、域名和设备不自动同步，可通过「我的存档」导出／导入。
+
+## 视觉设计记录
+
+- [v60 固定主参考、色卡、21形态与全部接续材料](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/releases/v60/README.md)
+- [2026-11-30 《对峙》与《门槛》黑灰金属和红毛线](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/docs/red-thread-design/2026-11-30-steel-yarn/README.md)
+- [2026-11-30 金属丝质感收录：椅子原图、画风参考、红线媒介与布景试验](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/docs/red-thread-design/2026-11-30-wire/README.md)
+- [2026-11-23 火柴人物与舞台设计记录：最新方向、探索取舍与三张样图](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/docs/red-thread-design/2026-11-23-match-identity/README.md)
+- [红线视觉设计 V10：效果图、交互预览与跨电脑接续记录](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/docs/red-thread-design/2026-11-16-v10/README.md)
+
+## v57 更新
+
+- 500 张正式卡的「在咫台检索」对齐到已核对的 https://diastage.art 检索地址和分类。这是深链对齐，不是重写卡面文案。
+- 编号、名称、维度、稀有度、攻防、名气、评分、小注、看点和标签都不改。277 张预留卡不改。
+- 新分享指向 `releases/v57/index.html`。公开入口使用 `?v=57`。v54、v55、v56 归档不改。
+
+## v56 更新
+
+- 500 张正式卡的小注、看点、简介和标签换成已审核文案；编号、名称、稀有度、攻防、名气和评分不变。
+- 146 条名词解释换成带例子的审核稿。33 张原先缺少压轴短文的卡补入短文，原有高星短文保留。
+- 卡面详情增加「在咫台检索」。点开标签仍先看游戏内名词解释，解释下可再检索该术语。
+- 新分享指向 `releases/v56/index.html`。v54、v55 归档不改。
 
 ## v55 更新
 
@@ -55,6 +82,6 @@
 - [固定常驻名单](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/docs/ACTIVE_CARDS_V39.json) · [卡片数据](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/docs/cards.json)
 - [500 张核心事实核查说明](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/docs/FACT_AUDIT_V50.md) · [此前 v48 核查记录](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/docs/FACT_AUDIT_V48.md)
 - [后续版本记录方式](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/changelog/README.md)
+- [咫人原型与规格](https://github.com/Canoeliu917/DiaGacha/blob/codex/scoring-v38/docs/figure-design/README.md)
 
 v50 已整合 500 张常驻卡的逐卡核心事实记录：464 张新增核查，36 张复用此前证据。这不等于通读 500 部原剧或全文逐句认证；部分证据仅覆盖公开摘要、预览与可见段落。评分仍是游戏编辑判断，跨剧故事属于创作联想。人物造型按轮廓、姿态、衣饰和道具区分，不把几何不同冒称为感知相似度低于某个百分比。
-
