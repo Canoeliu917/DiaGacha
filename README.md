@@ -1,9 +1,11 @@
 # DiaGacha · 咫牌
 
-**最新工作包：v60（2026-12-01）**。本轮归档暗铁丝与红毛线设计、用户认可主图、21种既有形态转译与16种姿态，方便跨电脑续作。运行玩法仍以v57为基线，500张卡尚未整体换图。
+**当前设计方向（2026-12-02）：[抽象铁丝舞台与戏剧关系](docs/red-thread-design/2026-12-02-abstract-wire-stage/README.md)** · [本轮看图入口](docs/red-thread-design/2026-12-02-abstract-wire-stage/index.html)。用户已弃用全部旧21型人物示意，包含v60中的21型及随后生成的修订图；后续以大形、姿态和人物关系重新制作，不再沿用这些人物模板。
 
-- **[打开 v60 设计与续作入口](https://canoeliu917.github.io/DiaGacha/releases/v60/index.html)**
-- **[下载 v60 工作包](https://github.com/Canoeliu917/DiaGacha/releases/tag/v60)** · [包内接续说明](releases/v60/START-HERE.md) · [21型目录](releases/v60/poses/catalog-21.md)
+**v60仅保留历史归档（2026-12-01）**，不作为当前人物造型标准。运行玩法仍以v57为基线，500张卡尚未整体换图；代码分类与卡池不因示意图弃用而改动。
+
+- [查看 v60 历史归档](https://canoeliu917.github.io/DiaGacha/releases/v60/index.html)
+- [下载 v60 历史工作包](https://github.com/Canoeliu917/DiaGacha/releases/tag/v60) · [当时的接续说明](releases/v60/START-HERE.md) · [已弃用21型历史目录](releases/v60/poses/catalog-21.md)
 
 戏剧混搭抽卡网页游戏。当前版本 **v57**（2026-11-16）面向小范围邀请试玩：500 张常驻卡，777 张长期总图鉴。
 

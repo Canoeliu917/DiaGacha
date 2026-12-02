@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>抽象铁丝舞台与戏剧关系 | DiaGacha</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f5ef; color: #242424; font: 16px/1.75 system-ui, "Microsoft YaHei", sans-serif; }
+    main { max-width: 1200px; margin: auto; padding: 32px 24px 48px; }
+    h1 { margin: 6px 0 16px; font-size: clamp(26px, 4vw, 40px); line-height: 1.3; }
+    h2 { margin: 0 0 8px; font-size: 23px; }
+    p { margin: 8px 0; }
+    a { color: #9c1720; text-underline-offset: 3px; }
+    .meta, footer { color: #666; font-size: 14px; }
+    .status { margin: 20px 0; padding: 16px 20px; border-left: 4px solid #B81B22; background: #fff; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 20px 0 28px; }
+    figure { margin: 28px 0; padding: 20px; background: #fff; border: 1px solid #dedbd4; }
+    figure img { display: block; width: 100%; height: auto; margin-top: 16px; }
+    figcaption { margin-top: 12px; color: #555; }
+    footer { margin-top: 28px; }
+    @media (max-width: 640px) { main { padding: 24px 16px 36px; } figure { padding: 12px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="meta">DiaGacha · 2026-12-02 · 当前设计方向 · 场景示意待确认</p>
+      <h1>抽象铁丝舞台与戏剧关系</h1>
+      <p>以宽阔、拉长、收拢、弓背的大形，少量长弧与关键转折表现人物；黑铁保留实体手弯质感，红绒线承载动作、动机与视向。</p>
+      <p>从递信与拒绝、指向与反问、邀请与迟疑的关系重新组织场景，让姿态、空间和留白成为画面的中心。</p>
+      <aside class="status" aria-label="版本状态">
+        <strong>全部旧21型人物示意已弃用，不再按服装分类套用模板。</strong>
+        <p>巾袍小图中红线与头部视向的呼应原则仍有效，第18型模板整体不沿用；v60与旧图仅保留历史归档。</p>
+      </aside>
+      <nav aria-label="设计资料">
+        <a href="README.md">当前设计记录与材质色卡</a>
+        <a href="prompts.json">本轮生成提示词</a>
+      </nav>
+    </header>
+
+    <figure>
+      <h2>门槛 · 递信与拒绝</h2>
+      <p>宽阔前倾与拉长后撤相对，关键物、手势与毛线头视向共同说明关系。</p>
+      <a href="scenes/threshold.png"><img src="scenes/threshold.png" alt="抽象铁丝门槛场景：递信者与后撤拒绝者，通过大形、手势与红毛线表现关系"></a>
+      <figcaption>保留舞台纵深与行动边界，避免服装结构图式的密集描边。</figcaption>
+    </figure>
+
+    <figure>
+      <h2>对峙 · 指向与反问</h2>
+      <p>展开与收拢、跨阶与守住位置形成对抗，重要道具与动作方向优先。</p>
+      <a href="scenes/confrontation.png"><img src="scenes/confrontation.png" alt="抽象铁丝对峙场景：以展开和收拢的形体及指向动作表现对抗"></a>
+      <figcaption>以整体重心和人与人之间的距离建立戏剧性，不沿用旧礼袍或甲胄模板。</figcaption>
+    </figure>
+
+    <figure>
+      <h2>空椅 · 邀请与迟疑</h2>
+      <p>空椅、人物间距、伸手和停顿组织画面，红毛线突出关键接触与回应。</p>
+      <a href="scenes/empty-chair.png"><img src="scenes/empty-chair.png" alt="抽象铁丝空椅场景：手弯铁丝椅子与邀请、迟疑的人物形成空间关系"></a>
+      <figcaption>椅子保留实体手弯的自然形态，后景金属较细较淡，人物与关键物保持清楚。</figcaption>
+    </figure>
+
+    <footer>材质基色：暗铁 #242424 · 红毛线 #B81B22 · 后景银灰 #8A8D8F。本页为新方向的场景示意，未修改代码分类、卡池或游戏规则。</footer>
+  </main>
+</body>
+</html>
