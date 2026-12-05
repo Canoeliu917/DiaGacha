@@ -1,5 +1,6 @@
 # 咫牌 · 红线视觉设计记录
 
+- [v60 场景图示标准（2026-12-05） · 《对峙》与《门槛》原图、提示词和互动方式](../../releases/v60/training/illustration-standard/README.md)
 - [当前统一规范：红色叙事驱动与固定材质色卡](MATERIAL_STYLE.md)
 - [2026-12-01 · 暗铁丝与红毛线三张场景示意图](2026-12-01-scenes/README.md) · [当前六维定义与玩法](2026-12-01-scenes/gameplay.md)
 - [2026-11-30 · 《对峙》与《门槛》黑灰金属和红毛线](2026-11-30-steel-yarn/README.md)

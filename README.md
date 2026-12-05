@@ -2,6 +2,8 @@
 
 ## 艺考六维舞台练习
 
+**[v60 场景图示标准（2026-12-05）：图一《对峙》、图二《门槛》](releases/v60/training/illustration-standard/README.md)**。两张定稿共同规定手绘墨线、留白、短墨影与叙事红绒线的用法。
+
 六个维度各 21 张，共 126 张。前四张围绕同一组情境，表演练习和情绪练习独立抽取。可在七组情境中重抽，也可只换一张重演。
 
 [打开艺考抽卡台](https://canoeliu917.github.io/DiaGacha/releases/v60/training/index.html) · [查看训练规则](releases/v60/training/rules.md) · [下载完整离线包](https://github.com/Canoeliu917/DiaGacha/releases/tag/v60-training-scenario)
