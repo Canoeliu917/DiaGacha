@@ -1,5 +1,11 @@
 # DiaGacha · 咫牌
 
+## 艺考六维舞台练习
+
+六个维度各 21 张，共 126 张。前四张围绕同一组情境，表演练习和情绪练习独立抽取。可在七组情境中重抽，也可只换一张重演。
+
+[打开艺考抽卡台](https://canoeliu917.github.io/DiaGacha/releases/v60/training/index.html) · [查看训练规则](releases/v60/training/rules.md) · [下载完整离线包](https://github.com/Canoeliu917/DiaGacha/releases/tag/v60-training-scenario)
+
 **当前设计方向（2026-12-02）：[抽象铁丝舞台与戏剧关系](docs/red-thread-design/2026-12-02-abstract-wire-stage/README.md)** · [本轮看图入口](docs/red-thread-design/2026-12-02-abstract-wire-stage/index.html)。用户已弃用全部旧21型人物示意，包含v60中的21型及随后生成的修订图；后续以大形、姿态和人物关系重新制作，不再沿用这些人物模板。
 
 **v60仅保留历史归档（2026-12-01）**，不作为当前人物造型标准。运行玩法仍以v57为基线，500张卡尚未整体换图；代码分类与卡池不因示意图弃用而改动。

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DiaGacha·咫牌 / 艺考舞台练习</title>
+  <style>
+    :root { color-scheme: light; --ink: #242424; --red: #B81B22; --gray: #8A8D8F; --paper: #faf9f6; --rule: #d9d7d1; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 system-ui, "Microsoft YaHei", sans-serif; }
+    main { max-width: 1140px; margin: auto; padding: 24px 28px 84px; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px 24px; padding-block: 0 16px; border-bottom: 1px solid var(--rule); }
+    a { color: #8c1820; text-underline-offset: .2em; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+    header { margin-block: 36px 26px; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: clamp(30px, 5.6vw, 64px); font-weight: 700; line-height: 1.12; margin-block: 6px 14px; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; line-height: 1.35; }
+    .label, .card-label, .card-id { font-size: .86rem; }
+    .label, .card-id { color: #525353; }
+    .controls { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; margin-block: 26px 0; }
+    button { font: inherit; color: inherit; cursor: pointer; }
+    .controls button, .redraw { background: transparent; border: 1px solid var(--gray); padding: .55em .9em; }
+    .controls .draw { display: inline-flex; align-items: center; gap: .75em; color: #8c1820; border-color: var(--red); }
+    .draw::before { content: ""; display: block; width: 2em; height: .55em; border-top: 2px solid var(--red); border-radius: 50%; transform: translateY(.14em) rotate(-6deg); }
+    .controls button:hover, .redraw:hover { background: #f0ebe6; }
+    #stage { padding-block: 14px 18px; border-block: 1px solid var(--rule); }
+    #stage p { margin-top: .45em; }
+    #hand, #gallery-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-block: 20px 48px; }
+    .card { padding: 16px; background: #fff; border: 1px solid var(--rule); display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
+    .card-top { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+    .card-label { color: #8c1820; font-weight: 660; }
+    .art-link { display: block; }
+    .card img { width: 100%; height: clamp(260px, 27vw, 320px); object-fit: contain; display: block; margin-bottom: 14px; }
+    .card h3 { padding-block: 8px 5px; border-top: 1px solid var(--red); }
+    .card dl, #directory dl { margin: .9em 0; }
+    dt { color: #525353; font-size: .86rem; font-weight: 650; }
+    dd { margin: 0 0 .55em; }
+    .redraw { align-self: flex-start; margin-top: auto; font-size: .88rem; }
+    #stage-gallery { padding-top: 18px; border-top: 1px solid var(--rule); }
+    #gallery-cards .card img { height: auto; aspect-ratio: 1; }
+    #gallery-cards .focus { margin-top: .75em; padding-left: .7em; border-left: 2px solid var(--red); }
+    #gallery-cards .stage-example { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 24px; align-items: center; }
+    #gallery-cards .stage-example .art-link { grid-row: 1 / span 2; }
+    #gallery-cards .stage-example img { margin: 0; }
+    #gallery-cards .stage-example .card-top { margin: 0 0 12px; align-self: end; }
+    #gallery-cards .stage-example .stage-copy { align-self: start; }
+    #directory { margin-top: 12px; border-top: 1px solid var(--rule); }
+    details { border-bottom: 1px solid var(--rule); }
+    summary { cursor: pointer; padding: 12px 4px; font-weight: 650; }
+    .directory-list { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .directory-list li { border-top: 1px solid var(--rule); padding: 12px; overflow-wrap: anywhere; }
+    .directory-list p { margin-top: .3em; }
+    .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+    @media (max-width: 900px) { #hand, #gallery-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .card img { height: clamp(220px, 34vw, 260px); } }
+    @media (max-width: 520px) {
+      main { padding: 16px 17px 52px; }
+      header { margin-top: 28px; }
+      #hand, #gallery-cards, .directory-list, #gallery-cards .stage-example { grid-template-columns: 1fr; }
+      .card img { height: clamp(210px, 63vw, 275px); }
+      #gallery-cards .stage-example .art-link { grid-row: auto; }
+      #gallery-cards .stage-example img { margin-bottom: 14px; }
+    }
+    @media print {
+      nav, .controls, .redraw, #stage-gallery, #directory-section { display: none; }
+      body { background: white; font-size: 10pt; }
+      main { padding: 0; }
+      header { margin-block: 0 14px; }
+      h1 { font-size: 27pt; }
+      #hand { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+      .card { break-inside: avoid; padding: 8px; }
+      .card img { height: 130px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="续作包导航">
+      <a href="../index.html">v60 续作包 · 人物与场景参考</a>
+      <a href="rules.html">完整规则与训练依据</a>
+      <a href="#stage-gallery">六张卡面与七类情境</a>
+      <a href="#directory">126 张卡目录</a>
+    </nav>
+    <header>
+      <p class="label">DiaGacha·咫牌</p>
+      <h1>艺考舞台练习</h1>
+      <p>六维各一张。用一个新事件、一个时空限制和双方各自的任务，开演一场即兴。</p>
+      <div class="controls">
+        <button type="button" class="draw" id="draw">牵红线抽一台</button>
+        <button type="button" id="sample">恢复示例六卡</button>
+      </div>
+    </header>
+    <section id="stage" aria-labelledby="scene-title">
+      <h2 id="scene-title">本轮场景</h2>
+      <p id="scene-brief"></p>
+      <p><strong>上台顺序</strong>　确认时空和物件 → 双方各按自己的任务行动 → 接住事件变化 → 把练习要求和角色反应带进下一步 → 结束后用卡上的问题复盘。</p>
+    </section>
+    <p class="sr-only" id="draw-status" role="status"></p>
+    <section id="hand" aria-label="本轮六张练习卡"></section>
+    <section id="stage-gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">六张卡面与七类情境</h2>
+      <p>每张样图对应一处改变行动的红线。点图查看原尺寸。</p>
+      <div id="gallery-cards"></div>
+    </section>
+    <section id="directory-section" aria-labelledby="directory-title">
+      <h2 id="directory-title">126 张卡目录</h2>
+      <div id="directory"></div>
+    </section>
+    <noscript>启用 JavaScript 后即可在离线页面抽卡。纸面练习请查看完整规则。</noscript>
+  </main>
+  <script src="deck.js" defer></script>
+  <script src="draw.js" defer></script>
+</body>
+</html>
